@@ -1,5 +1,6 @@
 package hu.steez;
 import hu.steez.gui.ClickGuiScreen; import hu.steez.module.*; import hu.steez.net.SteezUsers;
+import hu.steez.module.Module;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
