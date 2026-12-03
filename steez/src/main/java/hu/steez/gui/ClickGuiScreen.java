@@ -1,6 +1,6 @@
 package hu.steez.gui;
 import hu.steez.module.Module;
-import net.minecraft.client.gui.DrawContext; import net.minecraft.client.gui.Click; import net.minecraft.text.Text;
+import hu.steez.module.ModuleManager;
 import net.minecraft.client.gui.screen.Screen;
 public class ClickGuiScreen extends Screen {
   public ClickGuiScreen(){super(Text.literal("Steez Client"));}
